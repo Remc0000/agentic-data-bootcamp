@@ -30,8 +30,8 @@ keep the extracted checkout at that path. In an existing Copilot session use
 are enabled and point to the intended copy, particularly if another plugin
 already supplies the same names.
 
-For the challenge edition, begin with [Challenge 0](../challanges/challenge-0-foundation-setup.md)
-and choose Option A in [Challenge 1](../challanges/challenge-1-dbt-skills.md).
+For the challenge edition, begin with [Challenge 0](../challenges/challenge-0-foundation-setup.md)
+and choose Option A in [Challenge 1](../challenges/challenge-1-dbt-skills.md).
 The CLI's directory-add confirmation shows the registered path; `copilot skill list`
 may show only skill names and descriptions. CLI registration does not by itself
 activate the skills in VS Code Agent mode. Verify discovery in the client you use.
